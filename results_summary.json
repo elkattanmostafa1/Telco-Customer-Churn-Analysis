@@ -1,0 +1,74 @@
+{
+  "rows": 7043,
+  "overall_churn_pct": 26.54,
+  "selected_model": "Gradient Boosting",
+  "model_results": [
+    {
+      "Model": "Logistic Regression",
+      "CV_ROC_AUC": 0.846,
+      "Test_ROC_AUC": 0.842,
+      "Test_PR_AUC": 0.634,
+      "Recall@0.5": 0.559,
+      "Precision@0.5": 0.657,
+      "Churners_captured_in_top20pct": 0.497
+    },
+    {
+      "Model": "Random Forest",
+      "CV_ROC_AUC": 0.846,
+      "Test_ROC_AUC": 0.841,
+      "Test_PR_AUC": 0.648,
+      "Recall@0.5": 0.5,
+      "Precision@0.5": 0.665,
+      "Churners_captured_in_top20pct": 0.5
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV_ROC_AUC": 0.847,
+      "Test_ROC_AUC": 0.843,
+      "Test_PR_AUC": 0.66,
+      "Recall@0.5": 0.516,
+      "Precision@0.5": 0.666,
+      "Churners_captured_in_top20pct": 0.503
+    }
+  ],
+  "top_features": {
+    "Contract": 0.078,
+    "tenure": 0.0577,
+    "InternetService": 0.0097,
+    "OnlineSecurity": 0.0064,
+    "TotalCharges": 0.0061,
+    "MonthlyCharges": 0.0052,
+    "TechSupport": 0.0048,
+    "MultipleLines": 0.0048,
+    "PaymentMethod": 0.0032,
+    "OnlineBackup": 0.0014
+  },
+  "churn_by": {
+    "Contract": {
+      "Month-to-month": 42.71,
+      "One year": 11.27,
+      "Two year": 2.83
+    },
+    "Tenure_Cohort": {
+      "New (<1 yr)": 48.28,
+      "Mid-Term (1-3 yrs)": 25.95,
+      "Loyal (>3 yrs)": 11.93
+    },
+    "InternetService": {
+      "Fiber optic": 41.89,
+      "DSL": 18.96,
+      "No": 7.4
+    },
+    "PaymentMethod": {
+      "Electronic check": 45.29,
+      "Mailed check": 19.11,
+      "Bank transfer (automatic)": 16.71,
+      "Credit card (automatic)": 15.24
+    },
+    "TechSupport": {
+      "No": 41.64,
+      "Yes": 15.17,
+      "No internet service": 7.4
+    }
+  }
+}
